@@ -1,0 +1,15 @@
+{
+    "name": "Teto Clicker",
+    "short_name": "Teto Clicker",
+    "start_url": "index.html",
+    "display": "fullscreen",
+    "background_color": "#231F20",
+    "theme_color": "#000",
+    "description": "Click the Kasane Teto to earn some Baguettes!",
+    "icons": [{
+      "src": "TemplateData/icons/unity-logo-dark.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }]
+  }
